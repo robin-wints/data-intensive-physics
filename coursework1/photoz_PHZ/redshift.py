@@ -91,6 +91,9 @@ fig.suptitle('Redshift PDFs for Four Random Objects', fontsize=20, y=0.95)
 fig.savefig(os.path.join(out_dir, 'z_PDFs.png'), dpi=300, bbox_inches='tight')
 
 # Class distributions
+# Can't find what these numbers correspond to 
+# No classification ID tags in any of the fits files or headers 
+# that could be for this
 fig, ax = plt.subplots(1,1,figsize=(10,8))
 ax.bar(classes, cls_counts)
 ax.set_xlabel('Classifications')
