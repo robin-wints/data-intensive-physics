@@ -17,9 +17,8 @@
 source ~/initMamba.sh
 mamba activate euclid
 
-# Changes directory to the one being looked at when the 
-# job was submitted.
-cd $SLURM_SUBMIT_DIR
+# Changes directory to project one
+cd /user/home/nu23680/data-intensive-physics/coursework1
 
 # Run programmes
 python photoz_PHZ/redshift.py
