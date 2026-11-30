@@ -1,0 +1,395 @@
+{
+    "MER_FINAL-CAT": {
+        "path": "data/EUC_MER_FINAL-CAT_TILE102159484-EF6D85_20241026T003047.133877Z_00.00.fits",
+        "hdus": {
+            "CATALOG": {
+                "hdu_name": "EUC_MER__FINAL_CATALOG",
+                "hdu_index": 1,
+                "features": {
+                    "FLUX_VIS_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_VIS_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_VIS_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_VIS_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_Y_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_Y_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_Y_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_Y_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_J_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_J_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_J_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_J_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_H_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_H_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_H_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUX_H_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_VIS_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_VIS_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_VIS_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_VIS_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_Y_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_Y_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_Y_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_Y_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_J_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_J_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_J_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_J_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_H_1FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_H_2FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_H_3FWHM_APER": {
+                        "role": "input"
+                    },
+                    "FLUXERR_H_4FWHM_APER": {
+                        "role": "input"
+                    },
+                    "MU_MAX": {
+                        "role": "input"
+                    },
+                    "MUMAX_MINUS_MAG": {
+                        "role": "input"
+                    },
+                    "SEGMENTATION_AREA": {
+                        "role": "input"
+                    },
+                    "SEMIMAJOR_AXIS": {
+                        "role": "input"
+                    },
+                    "SEMIMAJOR_AXIS_ERR": {
+                        "role": "input"
+                    },
+                    "POSITION_ANGLE": {
+                        "role": "input"
+                    },
+                    "POSITION_ANGLE_ERR": {
+                        "role": "input"
+                    },
+                    "ELLIPTICITY": {
+                        "role": "input"
+                    },
+                    "ELLIPTICITY_ERR": {
+                        "role": "input"
+                    },
+                    "KRON_RADIUS": {
+                        "role": "input"
+                    },
+                    "KRON_RADIUS_ERR": {
+                        "role": "input"
+                    },
+                    "FWHM": {
+                        "role": "input"
+                    },
+                    "GAL_EBV": {
+                        "role": "input"
+                    },
+                    "GAL_EBV_ERR": {
+                        "role": "input"
+                    },
+                    "FLUX_VIS_TO_Y_TEMPLFIT": {
+                        "role": "target"
+                    },
+                    "FLUX_VIS_TO_J_TEMPLFIT": {
+                        "role": "target"
+                    },
+                    "FLUX_VIS_TO_H_TEMPLFIT": {
+                        "role": "target"
+                    },
+                    "FLUXERR_VIS_TO_Y_TEMPLFIT": {
+                        "role": "target"
+                    },
+                    "FLUXERR_VIS_TO_J_TEMPLFIT": {
+                        "role": "target"
+                    },
+                    "FLUXERR_VIS_TO_H_TEMPLFIT": {
+                        "role": "target"
+                    }
+                }
+            }
+        }
+    },
+    "MER_FINAL-CUTOUTS": {
+        "path": "data/EUC_MER_FINAL-CUTOUTS-CAT_TILE102159484-73BCF1_20241025T145359.184204Z_00.00.fits",
+        "hdus": {
+            "CUTOUTS": {
+                "hdu_name": "EUC_MER__CUTOUTS_CORNERS",
+                "hdu_index": 1,
+                "features": {
+                    "SEMIMAJOR_AXIS": {
+                        "role": "input"
+                    },
+                    "POSITION_ANGLE": {
+                        "role": "input"
+                    }
+                }
+            }
+        }
+    },
+    "MER_FINAL-MORPH": {
+        "path": "data/EUC_MER_FINAL-MORPH-CAT_TILE102159484-AE979F_20241026T003045.182961Z_00.00.fits",
+        "hdus": {
+            "MORPHOLOGY": {
+                "hdu_name": "EUC_MER__FINAL_MORPHOLOGY_CATALOG",
+                "hdu_index": 1,
+                "features": {
+                    "CONCENTRATION": {
+                        "role": "input"
+                    },
+                    "CONCENTRATION_ERR": {
+                        "role": "input"
+                    },
+                    "ASYMMETRY": {
+                        "role": "input"
+                    },
+                    "ASYMMETRY_ERR": {
+                        "role": "input"
+                    },
+                    "SMOOTHNESS": {
+                        "role": "input"
+                    },
+                    "SMOOTHNESS_ERR": {
+                        "role": "input"
+                    },
+                    "GINI": {
+                        "role": "input"
+                    },
+                    "GINI_ERR": {
+                        "role": "input"
+                    },
+                    "MOMENT_20": {
+                        "role": "input"
+                    },
+                    "MOMENT_20_ERR": {
+                        "role": "input"
+                    }
+                }
+            }
+        }
+    },
+    "PHZCAT": {
+        "path": "data/EUC_PHZ_PHZCAT__20241120T003850.158262Z_00.00.fits",
+        "hdus": {
+            "PHOTOZ": {
+                "hdu_name": "PHOTOZ CATALOG",
+                "hdu_index": 1,
+                "features": {
+                    "PHZ_MODE_1": {
+                        "role": "target"
+                    },
+                    "PHZ_90_INT": {
+                        "role": "target"
+                    },
+                    "PHZ_MODE_2_AREA": {
+                        "role": "target"
+                    },
+                    "PHZ_MODE_2": {
+                        "role": "target"
+                    }
+                }
+            },
+            "ZERO_POINT": {
+                "hdu_name": "ZERO_POINT",
+                "hdu_index": 2,
+                "features": {}
+            }
+        }
+    },
+    "STARSED": {
+        "path": "data/EUC_PHZ_STARSED__20241120T003936.665995Z_00.00.fits",
+        "hdus": {
+            "STARSED": {
+                "hdu_name": "",
+                "hdu_index": 1,
+                "features": {}
+            }
+        }
+    },
+    "GALAXYSED": {
+        "path": "data/EUC_PHZ_GALAXYSED__20241120T003959.957136Z_00.00.fits",
+        "hdus": {
+            "GALAXYSED": {
+                "hdu_name": "",
+                "hdu_index": 1,
+                "features": {}
+            }
+        }
+    },
+    "SPE_WIDE-CAT-LIN": {
+        "path": "data/EUC_SPE_WIDE-CAT-LIN-102159484_N_20241110T054343.637093Z_00.00.fits",
+        "hdus": {
+            "LINE_FEATURES": {
+                "hdu_name": "SPE_LINE_FEATURES_CAT",
+                "hdu_index": 1,
+                "features": {}
+            },
+            "ATOMIC_INDICES": {
+                "hdu_name": "SPE_ATOMIC_INDICES",
+                "hdu_index": 2,
+                "features": {}
+            },
+            "MOLECULAR_INDICES": {
+                "hdu_name": "SPE_MOLECULAR_INDICES",
+                "hdu_index": 3,
+                "features": {}
+            },
+            "CONTINUUM_FEATURES": {
+                "hdu_name": "SPE_CONTINUUM_FEATURES",
+                "hdu_index": 4,
+                "features": {}
+            }
+        }
+    },
+    "SPE_WIDE-CAT-MOD": {
+        "path": "data/EUC_SPE_WIDE-CAT-MOD-102159484_N_20241110T054509.870865Z_00.00.fits",
+        "hdus": {
+            "LINES": {
+                "hdu_name": "SPE_LINES_CATALOG",
+                "hdu_index": 1,
+                "features": {}
+            },
+            "GALAXY": {
+                "hdu_name": "SPE_GALAXY_MODELS",
+                "hdu_index": 2,
+                "features": {
+                    "SPE_Z": {
+                        "role": "extra"
+                    }
+                }
+            },
+            "STAR": {
+                "hdu_name": "SPE_STAR_MODELS",
+                "hdu_index": 3,
+                "features": {
+                    "SPE_Z": {
+                        "role": "extra"
+                    }
+                }
+            },
+            "QSO": {
+                "hdu_name": "SPE_QSO_MODELS",
+                "hdu_index": 4,
+                "features": {
+                    "SPE_Z": {
+                        "role": "extra"
+                    }
+                }
+            }
+        }
+    },
+    "SPE_WIDE-CAT-Z": {
+        "path": "data/EUC_SPE_WIDE-CAT-Z-102159484_N_20241110T054253.801351Z_00.00.fits",
+        "hdus": {
+            "QUALITY": {
+                "hdu_name": "SPE_QUALITY",
+                "hdu_index": 1,
+                "features": {}
+            },
+            "CLASSIFICATION": {
+                "hdu_name": "SPE_CLASSIFICATION",
+                "hdu_index": 2,
+                "features": {
+                    "SPE_STAR_PROB": {
+                        "role": "target"
+                    },
+                    "SPE_GAL_PROB": {
+                        "role": "target"
+                    },
+                    "SPE_QSO_PROB": {
+                        "role": "target"
+                    }
+                }
+            },
+            "GALAXY": {
+                "hdu_name": "SPE_GALAXY_CANDIDATES",
+                "hdu_index": 3,
+                "features": {
+                    "SPE_CONT_SNR": {
+                        "role": "extra"
+                    },
+                    "SPE_Z": {
+                        "role": "extra"
+                    }
+                }
+            },
+            "STAR": {
+                "hdu_name": "SPE_STAR_CANDIDATES",
+                "hdu_index": 4,
+                "features": {
+                    "SPE_CONT_SNR": {
+                        "role": "extra"
+                    }
+                }
+            },
+            "QSO": {
+                "hdu_name": "SPE_QSO_CANDIDATES",
+                "hdu_index": 5,
+                "features": {
+                    "SPE_CONT_SNR": {
+                        "role": "extra"
+                    },
+                    "SPE_Z": {
+                        "role": "extra"
+                    }
+                }
+            }
+        }
+    }
+}

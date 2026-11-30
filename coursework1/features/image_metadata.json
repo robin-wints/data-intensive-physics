@@ -1,0 +1,54 @@
+{
+    "VIS": {
+        "path": "data/EUC_MER_BGSUB-MOSAIC-VIS_TILE102159484-116033_20241025T015934.885975Z_00.00.fits",
+        "features": [
+            "CORNER_0_RA",
+            "CORNER_1_RA",
+            "CORNER_2_RA",
+            "CORNER_3_RA",
+            "CORNER_0_DEC",
+            "CORNER_1_DEC",
+            "CORNER_2_DEC",
+            "CORNER_3_DEC"
+        ]
+    },
+    "NIR-Y": {
+        "path": "data/EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE102159484-A9CCA7_20241024T221227.957725Z_00.00.fits",
+        "features": [
+            "CORNER_0_RA",
+            "CORNER_1_RA",
+            "CORNER_2_RA",
+            "CORNER_3_RA",
+            "CORNER_0_DEC",
+            "CORNER_1_DEC",
+            "CORNER_2_DEC",
+            "CORNER_3_DEC"
+        ]
+    },
+    "NIR-J": {
+        "path": "data/EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102159484-C026DB_20241024T213141.416722Z_00.00.fits",
+        "features": [
+            "CORNER_0_RA",
+            "CORNER_1_RA",
+            "CORNER_2_RA",
+            "CORNER_3_RA",
+            "CORNER_0_DEC",
+            "CORNER_1_DEC",
+            "CORNER_2_DEC",
+            "CORNER_3_DEC"
+        ]
+    },
+    "NIR-H": {
+        "path": "data/EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102159484-39CF67_20241024T214009.099906Z_00.00.fits",
+        "features": [
+            "CORNER_0_RA",
+            "CORNER_1_RA",
+            "CORNER_2_RA",
+            "CORNER_3_RA",
+            "CORNER_0_DEC",
+            "CORNER_1_DEC",
+            "CORNER_2_DEC",
+            "CORNER_3_DEC"
+        ]
+    }
+}

@@ -8,7 +8,7 @@ import json
 
 def get_metadata(feature_list):
     """
-    feature_list = list of tuples, where each tuple is (feature_col_name, role, description)
+    feature_list = list of tuples, where each tuple is (feature_col_name, role)
     """
     # Start with identifiers for tabular fits files, identifier name for each HDU (some HDUs actually have '' names)
     metadata = {
@@ -35,9 +35,8 @@ def get_metadata(feature_list):
                     for feature in feature_list:
                         if feature[0] in hdu.columns.names:
                             features[feature[0]] = {
-                                'role': feature[1],
+                                'role': feature[1]
                                 #dtype ?
-                                'description': feature[2]
                             }
                     hdus_info[metadata[identifier][0]] = {
                         'hdu_name': hdu.name,
@@ -49,12 +48,10 @@ def get_metadata(feature_list):
                     if match is not None:
                         features = {}
                         for feature in feature_list:
-                            print(feature[0], hdu.columns.names)
                             if feature[0] in hdu.columns.names:
                                 features[feature[0]] = {
-                                    'role': feature[1],
+                                    'role': feature[1]
                                     #dtype ?
-                                    'description': feature[2]
                                 }
                         hdus_info[match] = {
                             'hdu_name': hdu.name,
@@ -68,12 +65,20 @@ def get_metadata(feature_list):
         }
     return metadata
 
-# Feature list from features.ipynb
-feature_list = []
+# Feature list from json file saved in features.ipynb
+with open('features/features.json', 'r') as f:
+    feature_list = json.load(f)
 
-# Obtain metadata
+# Obtain and organise metadata
 metadata = get_metadata(feature_list)
 
 # Write to json file
-with open('tabular_config.json', 'w') as f:
-    json.dump(metadata, f)
+with open('features/tabular_metadata.json', 'w') as f:
+    json.dump(metadata, f, indent=4)
+
+"""
+Image metadata much simpler. 
+Can tell from photo_MERs/cutouts.py that all that is required is the 
+RA and DEC of all four corners of the cutout.
+Manually make this json file
+"""
